@@ -1,25 +1,25 @@
 class PlanAtlas < Formula
   desc "Local app that aggregates Claude Code plans into one searchable, browsable place"
-  homepage "https://github.com/wik1ngst-1103/plan-atlas"
-  version "0.1.0"
+  homepage "https://wik1ngst-1103.github.io/plan-atlas/"
+  version "0.1.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/wik1ngst-1103/plan-atlas/releases/download/v0.1.0/plan-atlas-aarch64-apple-darwin.tar.xz"
-      sha256 "60bd8e35abe48946aefc21ab7800f7aba305ac9fce24869e4ef5c7a45c22fbd5"
+      url "https://github.com/wik1ngst-1103/plan-atlas/releases/download/v0.1.1/plan-atlas-aarch64-apple-darwin.tar.xz"
+      sha256 "7fe47ef26748196be78efab6098376887b79fb8762d11aade3a40fa79d3468c8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/wik1ngst-1103/plan-atlas/releases/download/v0.1.0/plan-atlas-x86_64-apple-darwin.tar.xz"
-      sha256 "96215f445244cde9bf6424a0914cfaadf884489069a2dccf8ba8854734040c5a"
+      url "https://github.com/wik1ngst-1103/plan-atlas/releases/download/v0.1.1/plan-atlas-x86_64-apple-darwin.tar.xz"
+      sha256 "2143d75ba334cda7dcf46d6aaab03f5bfc994bf6f3507f675cd71b00d81881d2"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/wik1ngst-1103/plan-atlas/releases/download/v0.1.0/plan-atlas-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "aa8e88cff0bf3dc26e2bd7879e843b3b8cbb3b4b48ddbcd47a8f6e3d845fd575"
+      url "https://github.com/wik1ngst-1103/plan-atlas/releases/download/v0.1.1/plan-atlas-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "e201c649d8ed66665b83676b4502d5db1c3ed9679ba1b3925120e3fe71b4033d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/wik1ngst-1103/plan-atlas/releases/download/v0.1.0/plan-atlas-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "baf906edf77089c9d032d9bd36dfb4f40e3e7e630705379ac0348055c32f5a0a"
+      url "https://github.com/wik1ngst-1103/plan-atlas/releases/download/v0.1.1/plan-atlas-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "4d7c4d80b33a3b9b5c8d74e2d3f43e77df7bcdef076820d02a1495f13b9caa86"
     end
   end
   license "MIT"
