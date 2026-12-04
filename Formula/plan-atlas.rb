@@ -1,25 +1,25 @@
 class PlanAtlas < Formula
   desc "Local app that aggregates Claude Code plans into one searchable, browsable place"
   homepage "https://wik1ngst-1103.github.io/plan-atlas/"
-  version "0.4.0"
+  version "0.5.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/wik1ngst-1103/plan-atlas/releases/download/v0.4.0/plan-atlas-aarch64-apple-darwin.tar.xz"
-      sha256 "80f3447a37c5d7cfe881c069f9607e2f1dda472efecf09d4540f7566f084ab4e"
+      url "https://github.com/wik1ngst-1103/plan-atlas/releases/download/v0.5.0/plan-atlas-aarch64-apple-darwin.tar.xz"
+      sha256 "cef911cb6b1e7762dc3f1f6bf13d533c7b33d1ef89049624ef8a59f9d0d3466d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/wik1ngst-1103/plan-atlas/releases/download/v0.4.0/plan-atlas-x86_64-apple-darwin.tar.xz"
-      sha256 "8aecbd91e3e3184ef3d8e6361b95e7b825507c4faf29a1c58c6534510a5f078d"
+      url "https://github.com/wik1ngst-1103/plan-atlas/releases/download/v0.5.0/plan-atlas-x86_64-apple-darwin.tar.xz"
+      sha256 "1659dad3fe591f9caf22e08547ee54c5c37a776f4a8393615f2b241b13b1822a"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/wik1ngst-1103/plan-atlas/releases/download/v0.4.0/plan-atlas-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "ff9701b77c37ba77e9da26e5a768cd16fb0419b320fe42215fca7aba7d91d0a1"
+      url "https://github.com/wik1ngst-1103/plan-atlas/releases/download/v0.5.0/plan-atlas-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "e4902690645828aa059ef89aead8f5a23e5c9c9a652b70750a3c8635eac3a395"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/wik1ngst-1103/plan-atlas/releases/download/v0.4.0/plan-atlas-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "c757892edde07b2eb54691232832dbeeafb0f3368d1a6e20a9abd4bfd6fa184c"
+      url "https://github.com/wik1ngst-1103/plan-atlas/releases/download/v0.5.0/plan-atlas-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "04c2137437ccb56ade12e4c9cdcd1f2d9d67612b21d1996fcb8b6f9f4bd07410"
     end
   end
   license "MIT"
